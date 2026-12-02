@@ -4,8 +4,8 @@
 		"leaderName": "Arepa Lord",
 		"adjective": ["Areperro"],
 	  	"style": "Arepino",
-		"outerColor": [80, 37, 20],
-		"innerColor": [238, 215, 181],
+		"outerColor": [238, 215, 181],
+		"innerColor": [119, 2, 23],
 
 		"startBias": ["Mountain"],
 		"preferredVictoryType": "Cultural",
@@ -13,8 +13,8 @@
 	  
 		"uniqueName": "Arepa Cuisine",
 		"uniques": ["[+1] Movement <for [Land] units> <in [Hill] tiles> <with [Arepa]>",
-			"[-50]% maintenance on road & railroads <with [Arepa]>",
-			"[+1 Production] from [Great Improvement] tiles [in all cities] <within [1] tiles of a [Arepa House]>", "Expantionist"],
+			"[+5] HP when healing <within [2] tiles of a [Arepa House]>",
+			"Expantionist"],
 
 		"cities": ["Central Arepa","Aguapanela","Villa Chóclo","Puerto Boyacense","La Paila","Patacón",
 			   "Mogolla","Harinapan","Candelaria","Rellenas","Quesillo","Panela",
@@ -22,22 +22,37 @@
 			   "Sarapas","Puerto Angú","Arequipe,","Shocolade","Andiná","Desmechado",
 			  ]
   },
-{
-		"name": "Wonderland",
-		"leaderName": "Belias",
-	  	"style": "Belias",
-		"adjective": ["Maravillense"],
-		"outerColor": [39,126,205],
-		"innerColor": [255,255,255],
-		"startBias": ["Hill"],
-	
-		"uniqueName": "Wonderful Theocracy",
-		"uniques": [ "May choose [1] additional [Founder] beliefs when [founding] a religion",
-	        "May choose [1] additional [Enhancer] beliefs when [enhancing] a religion", "Theocracy"
-		],
+	{
+		"name": "The Fast Economists",
+		"leaderName": "Fast Doubloon",
+		"preferredVictoryType": "Scientific",
+		"startBias": ["Coast"],
+		"outerColor": [52, 30, 4],
+		"innerColor": [229, 181, 25],
 
-		"cities": ["Zulia","Wonderfort","Puerto unión","Monolith","Cumbres","Notmaracaibo","Buildercity",]
-  },
+		"uniqueName": "Growth over Force",
+		"uniques": ["[Gold] cost of purchasing items in cities [-15]%",
+		"[+1 Culture] from every [Mint] <after discovering [Economics]>",
+		"[+1 Culture] from every [Market] <after discovering [Economics]>",
+		"[+1 Culture] from every [Bank] <after discovering [Economics]>",
+		"[+1 Culture] from every [Stock Exchange] <after discovering [Economics]>",
+
+		"[+50]% [Gold] [in all cities] <during the [Ancient era]>",
+		"[+25]% [Gold] [in all cities] <during the [Classical era]>",
+		"[+20]% [Gold] [in all cities] <during the [Medieval era]>",
+		"[+15]% [Gold] [in all cities] <during the [Renaissance era]>",
+		"[+10]% [Gold] [in all cities] <during the [Industrial era]>",
+
+		"[+10]% [Gold] from Trade Routes <after adopting [Commerce]>",
+		
+		"Gifts of Gold to City-States generate [+20]% more Influence",
+		// Classification bonus
+			"Retain [+40]% of the happiness from a luxury after the last copy has been traded away",
+			"[+10]% [Gold] [in all cities]",
+			"[Gold] cost of purchasing [Melee] units [-15]%","[Culture] cost of purchasing [Melee] units [-15]%","[Faith] cost of purchasing [Melee] units [-15]%",
+		],
+		"cities": ["Doubloon City","Coin city","Free Zone","Baboon City"]
+	},
 {
 		"name": "Bamboo Kingdom",
 		"leaderName": "Bamboolord",
@@ -50,7 +65,8 @@
 		"preferredVictoryType": "Scientific",
 		
 		"uniqueName": "King of all Bamboo",
-		"uniques": ["[+1 Culture] from every [Scientist]","Starts with [Honor] adopted","[+3 Science] from each Trade Route", "Honor State"],
+		"uniques": ["[+1 Culture] from every [Scientist]","Starts with [Honor] adopted","[+3 Science] from each Trade Route", 
+			"Honor State"],
 
 		"cities": ["Bamboodail", "Bambooport", "Walled Community", "Jungle strikes first", "Science best stat", "Defensive Measurements", "Maybe an Airstrip", "Deutscher Stadtname", "Ninth City", "Runninglowonideas", "Still Standing", "Who needs this", "many cities"]
   },
@@ -65,7 +81,8 @@
 		"startBias": ["Coast"],
 		
 		"uniqueName": "Sovereign of the Seven Seas",
-		"uniques": ["Enables embarkation for land units <starting from the [Ancient era]>", "Enables [All] units to enter ocean tiles <starting from the [Ancient era]>","[+1 Production] from every [Fishing Boats]", "Peaceful - Diplomatic"],
+		"uniques": ["Enables embarkation for land units <starting from the [Ancient era]>", "Enables [All] units to enter ocean tiles <starting from the [Ancient era]>","[+1 Production] from every [Fishing Boats]",
+			"Peaceful - Diplomatic"],
 
 		"cities": ["Penguinville","Chillhaven","Penguino Bay","Frostfjord","Pebblebeach",
 				"Blizzard Heights","Flipper Beach","Penguinport","Sandy Shores","Palm Penguin","Antarctic Bay",

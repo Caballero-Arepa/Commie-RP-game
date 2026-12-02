@@ -1,4 +1,72 @@
 [
+	{
+		"name": "Sacred Lake",
+		"uniqueTo": "Bamboo Kingdom",
+		"gold": 1,
+		"food": 1,
+		"terrainsCanBeBuiltOn": ["Hill"],
+		"turnsToBuild": 14,
+		"uniques": ["Great Improvement", "[-2 Production]", "[+2 Culture, +2 Faith] for each adjacent [City center]", "[+1 Food] from [Fresh water] tiles <after discovering [Civil Service]>",	"Cannot be built on [Hill] tiles <with [1] to [6] neighboring [Sacred Lake] tiles>"],
+		"techRequired": "Construction",
+		"shortcutKey": "M"
+	},
+		 {
+        "name": "Skynet",
+        "uniqueTo": "Penguinesia",
+        "terrainsCanBeBuiltOn": ["Coast","Ocean"]
+        "food": 1,
+        "culture": 1,
+        "turnsToBuild": 5,
+        "techRequired": "Optics",
+        "uniques": [
+            "[+1 Production] <after discovering [Navigation]>",
+            "[+1 Culture] <after discovering [Flight]>",
+            "Cannot be built on [resource] tiles",
+            "Pillaging this improvement yields approximately [+20 Gold]"
+        ]
+    },
+	{
+		"name": "Pineapple Plantation",		
+        "uniqueTo": "Sylvanor",
+		"terrainsCanBeBuiltOn": ["Jungle"],
+		"gold": 2,
+		"turnsToBuild": 7,
+		"techRequired": "Calendar",
+		"uniques": [
+				"Provides [1] [Pineapple]",
+				"[+1 Food] <after discovering [Fertilizer]>",
+				"Cannot be built on [Bonus resource] tiles", 
+				"Cannot be built on [Luxury resource] tiles",
+				"Does not need removal of [Jungle]"]
+	},
+	{
+		"name": "Coffee Hacienda",
+		"uniqueTo": "Arepandia",
+		"terrainsCanBeBuiltOn": ["Hill"],
+		"uniques": ["Provides [1] [Coffee]",
+			"Cannot be built on [Tundra] tiles","Cannot be built on [Snow] tiles","Cannot be built on [Desert] tiles","Does not need removal of [Jungle]",
+			"Great Improvement","Will not be displayed in Civilopedia",
+			"Pillaging this improvement yields approximately [+57 Gold]",
+		]
+	},
+	{
+		"name": "Dirt Canal Construction Site",
+		"terrainsCanBeBuiltOn": ["Coast"],
+		"uniques": [
+			"Turn this tile into a [Plains] tile",
+			"Cannot be built on [Hill] tiles","Can only be built on [Coastal] tiles"]
+	},
+	{
+		"name": "Panama Canal Construction Site",
+		"terrainsCanBeBuiltOn": ["Land","Dirt Canal","Concrete Canal"],
+		"uniques": [
+			"Removes removable features when built",
+			"Turn this tile into a [Coast] tile",
+			"Turn this tile into a [Panama Canal] tile",
+			"Can only be built on [Coastal] tiles",
+			"Cannot be built on [Land] tiles <with [3] to [6] neighboring [Canal] tiles>",
+			"Canal"]
+	},
 	// Unique Choices
 	{
 		"name": "UI 1",

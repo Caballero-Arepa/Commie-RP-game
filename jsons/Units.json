@@ -36,7 +36,84 @@
 		"promotions": ["Ignore terrain cost"],
 		"attackSound": "nonmetalhit"
 	},
+	{
+		"name": "Artillery",
+		"unitType": "Siege",
+		"movement": 2,
+		"strength": 21,
+		"rangedStrength": 28,
+		"range": 3,
+		"cost": 320,
+		"requiredTech": "Dynamite",
+		"upgradesTo": "Rocket Artillery",
+		"uniques": ["[+200]% Strength <vs cities> <when attacking>","No defensive terrain bonus",
+			"Must set up to ranged attack","[-1] Sight", "Never appears as a Barbarian unit",
+		"Can transform to [DANA] <for [Bamboo Kingdom] Civilizations> <after turn number [160]>"],
+		"promotions": ["Indirect Fire"],
+		"attackSound": "artillery"
+	},
+	{
+		"name": "Dirt Canal UnDigger",
+		"uniqueTo": "The Imperium of Fire",
+		"unitType": "Civilian",
+		"movement": 2,
+		"requiredTech": "Physics",
+		"uniques": [
+			"Can instantly construct a [Dirt] improvement <once> <after which this unit is consumed>"],
+		"cost": 1
+	},
+	
 	//Unique choices
+	
+	{
+		"name": "Mehal Sefari",
+		"unitType": "Gunpowder",
+		"replaces": "Rifleman",
+		"uniqueTo": "Reactorland",
+		"movement": 2,
+		"strength": 34,
+		"cost": 200,
+		"requiredTech": "Rifling",
+		"obsoleteTech": "Replaceable Parts",
+		"upgradesTo": "Great War Infantry",
+		"promotions": ["Drill I","Home Sweet Home"],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Keshik",
+		"unitType": "Archery",
+		"replaces": "Knight",
+		"uniqueTo": "The Imperium of Fire",
+		"range": 2,
+		"movement": 5,
+		"strength": 15,
+		"rangedStrength": 16,
+		"cost": 120,
+		"requiredTech": "Chivalry",
+		"requiredResource": "Horses",
+		"upgradesTo": "Cavalry",
+		"obsoleteTech": "Military Science",
+		"uniques": ["Can move after attacking","No defensive terrain bonus"],
+		"promotions": ["Great Generals I", "Quick Study"],
+		"attackSound": "arrow"
+	},
+	{
+		"name": "DANA",
+		"unitType": "Siege",
+		"uniqueTo": "Bamboo Kingdom",
+		"movement": 3,
+		"strength": 21,
+		"rangedStrength": 28,
+		"range": 3,
+		"cost": 320,
+		"requiredTech": "Dynamite",
+		"upgradesTo": "Rocket Artillery",
+		"uniques": ["[+200]% Strength <vs cities> <when attacking>","No defensive terrain bonus",
+			"Must set up to ranged attack","[-1] Sight", "Never appears as a Barbarian unit"],
+		"promotions": ["Indirect Fire"],
+		"attackSound": "artillery"
+	},
+	
 	{
 		"name": "UU 1",
 		"unitType": "Scout",
@@ -345,4 +422,16 @@
 		"uniques": ["Never appears as a Barbarian unit","Unbuildable","Will not be displayed in Civilopedia"],
 		"attackSound": "nonmetalhit"
 	}
+{
+		"name": "Skynet Work Boats",
+		"replaces": "Work Boats",
+		"uniqueTo": "Penguinesia",
+		"unitType": "Civilian Water",
+		"movement": 12,
+		"cost": 30,
+		"hurryCostModifier": -100,
+		"requiredTech": "Sailing",
+		"uniques": ["Cannot enter ocean tiles <before discovering [Astronomy]>", "May create improvements on water resources",
+            "Uncapturable", "Automation is a primary action","Can build [Water] improvements on tiles","Can move immediately once bought"]
+	},
 ]

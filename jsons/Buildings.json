@@ -45,7 +45,7 @@
 		"replaces": "Temple",
 		"uniqueTo": "The Reactors",
 		"maintenance": 0,
-		"uniques": ["Doubles Gold given to enemy if city is captured"],
+		"uniques": ["[+100]% Gold given to enemy if city is captured <in this city>"],
 		"faith": 2,
 		"happiness": 2,
 		"requiredBuilding": "Shrine",
@@ -59,11 +59,184 @@
 		"specialistSlots": {"Archiver": 1},
 		"hurryCostModifier": 25,
 		"maintenance": 1,
-		"uniques": ["[+1 Science] per [2] population [in this city]", "+1 Archiver slot (+3 [Science], +3 [Culture], +4 Great Scientist Points)"],
+		"uniques": ["[+1 Science] per [2] population [in this city]", "Comment [+1 Archiver slot (+3 [Science], +3 [Culture], +4 Great Scientist Points)]"],
 		"requiredTech": "Writing",
 		"civilopediaText": [
-			{"text": "A place where the Archiver store their records of the world."},
+			{"text": "Hollow Basements dug beneath ceremonial buildings in the Realm of the Bamboonic Tribe. Originally meant to store food, ever since the invention of the Bamboonic script they were turned into a safe house for important scrolls to protect them from heat, extreme weather conditions and the illiterate public. Traditionally the scrolls are rolled onto a bamboo stick retrieved from the Sprout Reserve, a small jungle region north of Bamboodail reached after a 3 days walk trough the desert or about 5 days through the arid plains. Every year, around 14 men are lost on that journey. Tradition and knowledge therefor exceeds the meaning of individual human life."},
         ]
+	},
+	{
+		"name": "Tinkerer's Depot",
+		"uniqueTo": "The Fast Economists",
+		"replaces": "Observatory",
+		"maintenance": 0,
+		"percentStatBonus": {"science": 50},
+		"uniques": ["Can be built in all cities"],
+		"requiredTech": "Astronomy",
+		"civilopediaText": [
+			{"text": "In these Academies the greatest minds talk about how to further increase their wealth and income, bringing new inventions and discoveries to their nation"},
+        ]
+	},
+		{
+			"name": "Public House",
+			"uniqueTo": "The Fast Economists",
+			"replaces": "Temple",
+			"faith": 2,
+			"culture": 1,
+			"requiredBuilding": "Shrine",
+			"maintenance": 3,
+			"hurryCostModifier": 25,
+			"requiredTech": "Philosophy",
+			"uniques": ["Only available <when religion is enabled>", "[-10]% Unhappiness from [Population] [in this city]", "Provides [1] [Spiral Pottery]", "Destroyed when the city is captured"]
+		},
+	{
+		"name": "Bazaar",
+		"replaces": "Market",
+		"uniqueTo": "Arepandia",
+		"gold": 2,
+		"specialistSlots": {"Merchant": 1},
+		"hurryCostModifier": 25,
+		"percentStatBonus": {"gold": 25},
+		"uniques": ["Provides 1 extra copy of each improved luxury resource near this City",
+			"[+2 Gold] from [Oil] tiles [in this city]", "[+2 Gold] from [Oasis] tiles [in this city]"],
+		"requiredTech": "Currency"
+	},
+	{
+		"name": "Church of Gears",
+		"replaces": "Temple",
+		"uniqueTo": "Penguinesia",
+		"faith": 2,
+		"production": 2,
+		"percentStatBonus": {"faith": 15},
+		"requiredBuilding": "Shrine",
+		"maintenance": 2,
+		"hurryCostModifier": 25,
+		"requiredTech": "Philosophy",
+		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured", "+15% Faith in this city"]
+	},
+	{
+		"name": "Ancestor Tree",
+		"uniqueTo": "Sylvanor",
+		"cost": 175,
+		"culture": 1,
+		"faith": 1,
+		"uniques": ["Cannot be purchased", "[+1 Faith, +1 Culture] <in [Capital] cities>",
+					],
+		"requiredTech": "Civil Service",
+		"civilopediaText": [
+			{"text": "A tree sprout from the fallen body of the first ever Sylvans. Ancestor Tree is a sacred site, a rememberance of the ever-changing nature of life."},
+        ]
+	},
+	{
+			"name": "Amber Fishery",
+			"replaces": "Mint",
+			"uniqueTo": "The Fast Economists",
+			"maintenance": 0,
+			"hurryCostModifier": 25,
+			"uniques": ["Must be next to [Coast]","Provides [1] [Amber]","[+1 Gold] from [Coast] tiles [in this city]"],
+			"requiredTech": "Currency"
+		},
+	{
+		"name": "Posha",
+		"uniqueTo": "Arepandia",
+		"replaces": "Stable",
+		"maintenance": 1,
+		"requiredNearbyImprovedResources": ["Horses","Sheep","Cattle"],
+		"hurryCostModifier": 25,
+		"uniques": ["[+15]% Production when constructing [Mounted] units [in this city]", "[+1 Food] from [Plains] tiles [in this city]",
+			"[+1 Production] from [Cattle] tiles [in this city]",
+			"[+1 Production] from [Horses] tiles [in this city]",
+			"[+1 Production] from [Sheep] tiles [in this city]"],
+		"requiredTech": "Horseback Riding"
+	},
+	{
+	"name": "Freeport",
+	"cost":250,
+	"replaces":"Seaport",
+	"requiredTech":"Navigation",
+	"uniqueTo":"The Imperium of Fire",
+	"maintenance":3,
+	"requiredBuilding": "Harbor",
+	"uniques":[
+		"[+5]% [Gold] from Trade Routes",
+		"[+15]% Production when constructing [Water] units [in this city]",
+		"Must be next to [Coast]",
+		"[+1 Happiness] from [Luxury resource] tiles [in this city]",
+		"No [Gold] from Water tiles"
+	]
+	},
+	{
+		"name": "Star Gazing Spot",
+		"replaces": "Amphitheater",
+		"uniqueTo": "Bamboo Kingdom",
+        	"culture": 2,
+        	"happiness": 2,
+        	"specialistSlots": {"Artist": 1},
+        	"requiredBuilding": "Monument",
+       		"maintenance": 1,
+        	"hurryCostModifier": 25,
+        	"uniques": ["[+2 Science] <after discovering [Astronomy]>","Destroyed when the city is captured"],
+        	"requiredTech": "Drama and Poetry"
+  	},
+	{
+		"name": "Geothermal Plant",
+		"replaces": "Hydro Plant",
+		"uniqueTo": "Sylvanor",
+		"hurryCostModifier": 0,
+		"specialistSlots": {"Engineer": 1},
+		"production": 8,
+		"maintenance": 3,
+		"requiredTech": "Electricity"
+	},
+	{
+		"name": "The Panama Canal",
+		"uniqueTo": "The Fast Economists",
+		"isWonder": true,
+		"requiredTech": "Steam Power",
+		"cost": 1200,
+		"uniques": [
+			"[+1 Science] from each Trade Route","[+1 Production, +1 Science, +4 Gold] from every [Panama Canal]",
+			"[+1 Production, +1 Gold, +1 Food] from [Water] tiles [in all cities] <in cities with a [Harbor]>",
+			"Creates a [Panama Canal] improvement on a specific tile",],
+		"greatPersonPoints": {"Great Engineer": 2},
+		"civilopediaText": [
+			{
+				"text": "Arguably the most important canals on the planet, located at the isthmus of Panama, this impressive works manage to transport ships from ocean to ocean, elevating them over 20 meters and then bringing them down to the other side, saving you from 10,000 miles of sea travel."
+			}
+		]
+	},
+		{
+		"name": "Coffee Axis",
+		"replaces": "Windmill",
+		"requiredTech": "Economics",
+		"maintenance": 2,
+		"uniqueTo": "Arepandia",
+		"uniques": [
+			"Creates a [Coffee Hacienda] improvement on a specific tile",
+			    "+1 Coffee from Coffee Hacienda",
+			    "[+1 Production, +1 Culture, +1 Gold] from [Coffee Hacienda] tiles [in this city]",
+			    "The Hacienda Cannot be build on Desert, Tundra nor Snow, only at Grassland/Plains Hills",
+			    "Limited to [4] per Civilization","Destroyed when the city is captured","Unsellable"],
+		"civilopediaText": [
+			{
+				"text": "Located in the mountains, the long-lasting culture of Coffee plantation has made the people there experts on the matter. Here is where the magic happens, where Colombia gets the best quality of Coffee in the world."
+			}
+		]
+    },
+	{
+		"name": "Spirify",
+		"uniqueTo": "The Imperium of Fire",
+		"replaces": "Courthouse",
+		"maintenance": 4,
+		"cost": 80,
+		"happiness": 1,
+		"hurryCostModifier": 50,
+		"uniques": ["Removes extra unhappiness from annexed cities",
+			"[-10]% Unhappiness from [Population] [in this city]",
+			"Comment [Can be bought for 150 [Faith]]",
+			"Can only be built <in [Annexed] cities>"
+			],
+		"requiredTech": "Mathematics"
 	},
 		//New
 	{
@@ -94,16 +267,24 @@
 	{
 		"name": "UB 4", //rename to: 
 		"cost": 0,
-		"uniqueTo": "Spectator",
+		"uniqueTo": "The Fast Economists",
 		"uniques": [ 
-			"Unbuildable"]
+	                "Remove [Tradition] and refund [100]% of its cost",
+	                "Remove [Aristocracy] and refund [100]% of its cost",
+	                "Remove [Honor] and refund [100]% of its cost",
+	                "Remove [Piety] and refund [100]% of its cost",
+	                "Remove [Organized Religion] and refund [100]% of its cost",
+			"Only available <in [Capital] cities>", "Limited to [1] per Civilization",
+			"Unsellable","Automatically built in all cities where it is buildable"]
 	},
 	{
 		"name": "UB 5", //rename to: 
 		"cost": 0,
-		"uniqueTo": "Spectator",
+		"uniqueTo": "Penguinesia",
 		"uniques": [ 
-			"Unbuildable"]
+			"Gain [320] [Faith]",
+			"Only available <in [Capital] cities>", "Limited to [1] per Civilization",
+			"Unsellable","Automatically built in all cities where it is buildable"]
 	},
 	{
 		"name": "UB 6", //rename to: 
@@ -309,7 +490,7 @@
 			"[-10]% unhappiness from the number of cities",
 			"[+2 Gold, +1 Food, +1 Production] from each Trade Route",
 			"[+1 Producton, +1 Culture] from every [Embassy]", //Embassy bonus
-			"Only available <for [Expantionist]> <in cities with a [Palace]> <in cities without a [Classification]>",
+			"Only available <for [Expantionist] Civilizations> <in cities with a [Palace]> <in cities without a [Classification]>",
 			"Destroyed when the city is captured","Classification"],
 	},
 	{
@@ -319,7 +500,7 @@
 			"[+10]% [Science] [in capital]",
 			"[+10]% [Culture] [in all cities]",
 			"Gain Access to Research Funding instead of Research Agreements","Science gained from research agreements [-100]%",
-			"Only available <for [Isolationist]> <in cities with a [Palace]> <in cities without a [Classification]>",
+			"Only available <for [Isolationist] Civilizations> <in cities with a [Palace]> <in cities without a [Classification]>",
 			"Destroyed when the city is captured","Classification"],
 	},
 	{
@@ -341,7 +522,7 @@
 			"Production to [Science] conversion in cities changed by [+25]%",
 			"[+1 Science, +1 Happiness] from every [Embassy]", //Embassy bonus
 			"[+25]% of excess happiness converted to [Science]", //Peaceful bonus happiness
-			"Only available <for [Peaceful - Scientific]> <in cities with a [Palace]> <in cities without a [Classification]>",
+			"Only available <for [Peaceful - Scientific] Civilizations> <in cities with a [Palace]> <in cities without a [Classification]>",
 			"Destroyed when the city is captured","Classification"],
 	},
 	{
@@ -352,7 +533,7 @@
 			"Resting point for Influence with City-States is increased by [15]",
 			"[+1 Gold, +1 Culture, +1 Happiness] from every [Embassy]", //Embassy bonus
 			"[+25]% of excess happiness converted to [Gold]", //Peaceful bonus happiness
-			"Only available <for [Peaceful - Diplomatic]> <in cities with a [Palace]> <in cities without a [Classification]>",
+			"Only available <for [Peaceful - Diplomatic] Civilizations> <in cities with a [Palace]> <in cities without a [Classification]>",
 			"Destroyed when the city is captured","Classification"],
 	},
 	//Religious
@@ -400,7 +581,7 @@
 			"[10]% Strength <for [All] units> <when fighting in [Friendly Land] tiles> <while the empire is happy>",
 			"[+1 Happiness] from every [Barracks]",
 			"[+1 Gold, +1 Faith] from every [Embassy]", //Embassy bonus
-			"Only available <for [Honor State]> <in cities with a [Palace]> <in cities without a [Classification]>",
+			"Only available <for [Honor State] Civilizations> <in cities with a [Palace]> <in cities without a [Classification]>",
 			"Destroyed when the city is captured","Classification"],
 	},
 	{
@@ -409,7 +590,7 @@
 		"uniques": [ "Automatically built in all cities where it is buildable",
 			"[+15]% Production when constructing [Military] units [in all cities]", //General Offensive Bonus
 			"[Great General] is earned [+20]% faster", //Also general Bonus
-			"Damage is ignored when determining unit Strength <for [Land] units>",
+			"No damage penalty for wounded units <for [Land] units>",
 			"[+15]% Strength <vs cities> <when attacking> <for [{Melee} {Land}] units>",
 			"Only available <for [Warmonger]> <in cities with a [Palace]> <in cities without a [Classification]>",
 			"Destroyed when the city is captured","Classification"],
