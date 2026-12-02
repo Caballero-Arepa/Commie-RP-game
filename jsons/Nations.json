@@ -4,8 +4,8 @@
 		"leaderName": "Arepa Lord",
 		"adjective": ["Areperro"],
 	  	"style": "Arepino",
-		"outerColor": [238, 215, 181],
-		"innerColor": [119, 2, 23],
+		"outerColor": [52, 30, 4],
+		"innerColor": [238, 215, 181],
 
 		"startBias": ["Mountain"],
 		"preferredVictoryType": "Cultural",
