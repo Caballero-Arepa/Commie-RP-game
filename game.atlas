@@ -6,35 +6,42 @@ filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 LeaderIcons/Inca Arepa
   rotate: false
-  xy: 4, 180
+  xy: 4, 212
   size: 768, 768
   orig: 768, 768
   offset: 0, 0
   index: -1
+NationIcons/Arepandia
+  rotate: false
+  xy: 4, 4
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 ReligionIcons/Pachamama
   rotate: false
-  xy: 4, 72
+  xy: 780, 880
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Deer+Camp-Arepandia
   rotate: false
-  xy: 780, 892
+  xy: 212, 148
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/National Canal-Arepandia
   rotate: false
-  xy: 4, 4
+  xy: 780, 812
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Uluru
   rotate: false
-  xy: 112, 116
+  xy: 888, 924
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
